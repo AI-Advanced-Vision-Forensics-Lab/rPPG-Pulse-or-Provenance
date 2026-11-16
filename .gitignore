@@ -1,0 +1,44 @@
+# local configuration and credentials
+configs/paths.json
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*credentials*.json
+*service-account*.json
+.config/gcloud/
+.netrc
+
+# data, results, checkpoints (dataset licenses do not allow redistribution)
+data/
+results/
+*.mp4
+*.avi
+*.npy
+*.npz
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.onnx
+*.tflite
+*.png
+*.jpg
+*.pdf
+logs/
+
+# compiled stubs (build locally from src/fg2027/glstub/*.c if needed)
+*.so
+*.so.*
+
+# python and tooling caches
+__pycache__/
+*.py[cod]
+.venv/
+.smoke/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store

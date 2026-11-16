@@ -1,0 +1,12 @@
+{
+  "_comment": "Copy to configs/paths.json (git-ignored) or point RPPG_CONFIG at your copy. Empty results_root = <data_root>/results/fg2027.",
+  "data_root": "/path/to/data",
+  "results_root": "",
+  "python": "",
+  "rhythmformer_repo": "/path/to/RhythmFormer",
+  "liveportrait_repo": "/path/to/LivePortrait",
+  "tpsmm_repo": "/path/to/TPSMM",
+  "tpsmm_python": "/path/to/envs/tpsmm/bin/python",
+  "deepfakeson_phys_repo": "/path/to/DeepFakesON-Phys",
+  "bucket": ""
+}

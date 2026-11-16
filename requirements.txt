@@ -1,0 +1,24 @@
+# Main environment (Python 3.10). Versions are the ones the paper's results were produced with.
+# CUDA 11.8 wheels for torch / torchvision:
+--extra-index-url https://download.pytorch.org/whl/cu118
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+timm==1.0.30
+opencv-contrib-python==4.13.0.92          # required by mediapipe
+opencv-python-headless==4.13.0.92         # provides the active cv2 build; see README: reinstall it after this file
+mediapipe==0.10.35
+matplotlib==3.10.9
+imageio-ffmpeg==0.6.0
+Pillow==12.3.0
+ftfy==6.3.1
+regex==2026.9.29
+tqdm==4.64.0
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+# Not listed here, because they run in their own environments or come from external repositories:
+#   RhythmFormer (neural_methods.*): clone the RhythmFormer repository and install its requirements (see README)
+#   LivePortrait (q1_lp_generate.py, q1_lp_realcrop.py): its own environment and requirements
+#   TPSMM (t6_tps_generate.py, u5_ckpt.py): its own environment, created by src/fg2027/t6_setup.sh with pinned versions
